@@ -9,6 +9,8 @@ class GreetingConfig:
     uppercase: bool = False
     repeat: int = 1
     separator: str = " "
+    locale: str = "en"
+    trailing_newline: bool = False
     extra_options: dict = field(default_factory=dict)
 
 
