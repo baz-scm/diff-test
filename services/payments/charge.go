@@ -4,7 +4,6 @@ func Charge(amount int) error {
 	if err := ValidateAmount(amount); err != nil {
 		return err
 	}
-	auditLog(amount)
 	return nil
 }
 
